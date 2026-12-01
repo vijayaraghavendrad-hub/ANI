@@ -1,0 +1,12 @@
+{
+  "schema_version": "draft-1",
+  "project_title": "The Hidden Sword",
+  "duration_seconds": 16,
+  "aspect_ratio": "16:9",
+  "style": "handcrafted",
+  "characters": [{"id": "warrior-01", "description": "Adult adventurer with red scarf, navy cloak and brown boots"}],
+  "scenes": [
+    {"id": "scene-01", "duration_seconds": 8, "character_ids": ["warrior-01"], "setting": "Abandoned temple entrance", "action": "Warrior cautiously enters the temple", "camera": "Wide tracking shot", "narration": "Beyond the ruined gates lay a forgotten secret."},
+    {"id": "scene-02", "duration_seconds": 8, "character_ids": ["warrior-01"], "setting": "Temple inner chamber", "action": "Warrior reaches toward a glowing sword", "camera": "Slow medium close-up", "narration": "The blade began to glow as the warrior approached."}
+  ]
+}
